@@ -96,3 +96,4 @@ export const commitTypes: Record<string, string> = {
   ci: "Changes to CI configuration files and scripts",
   build: "Changes that affect the build system or external dependencies",
 };
+// adjust
